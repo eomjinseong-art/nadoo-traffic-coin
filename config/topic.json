@@ -1,0 +1,666 @@
+{
+  "id": "coin",
+  "siteName": "나두 신호등 · 코인",
+  "siteShort": "코인 신호등",
+  "siteUrl": "https://nadoo-traffic-coin.vercel.app",
+  "counterNamespace": "nadoo-traffic-coin",
+  "topicKo": "자동차",
+  "tagline": "코인 유튜브를 AI가 읽고 정리하는 영상 요약 매체 · 투자 권유 아님",
+  "description": "비트코인·알트코인·가상자산 뉴스 유튜브를 AI가 기사 형식으로 요약하고 신호등으로 판정해 드려요. 투자 권유가 아닌 참고 정보입니다.",
+  "seoKeywords": [
+    "코인 유튜브 요약",
+    "비트코인 뉴스",
+    "암호화폐 뉴스",
+    "이더리움",
+    "알트코인",
+    "가상자산 규제",
+    "나두"
+  ],
+  "tagLabel": "코인",
+  "tagHint": "코인·프로젝트·거래소 이름 (예: 비트코인, 이더리움, 솔라나, ETF)",
+  "promptTopic": "코인·가상자산(비트코인, 이더리움, 알트코인, 시장 분석, 규제·정책 뉴스, 블록체인 기초)",
+  "searchQueries": [],
+  "limits": {
+    "lookbackHours": 72,
+    "minViews": 300,
+    "maxPerRun": 5,
+    "dailyCap": 50,
+    "videoFallbackPerRun": 2,
+    "videoFallbackPerDay": 13,
+    "videoMaxMinutes": 60,
+    "videoClipSeconds": 300,
+    "transcriptMaxChars": 30000,
+    "retentionDays": 30,
+    "maxItems": 3000,
+    "chunkSize": 40,
+    "rewritePerRun": 10,
+    "briefingHourKST": 21,
+    "briefingKeep": 90
+  },
+  "channels": [
+    {
+      "id": "UCbLhGKVY-bJPcawebgtNfbw",
+      "name": "Altcoin Daily",
+      "lang": "en"
+    },
+    {
+      "id": "UCjemQfjaXAzA-95RKoy9n_g",
+      "name": "Discover Crypto",
+      "lang": "en"
+    },
+    {
+      "id": "UCN9Nj4tjXbVTLYWN0EKly_Q",
+      "name": "Crypto Banter",
+      "lang": "en"
+    },
+    {
+      "id": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "name": "Benjamin Cowen",
+      "lang": "en"
+    },
+    {
+      "id": "UCGyqEtcGQQtXyUwvcy7Gmyg",
+      "name": "Altcoin Buzz",
+      "lang": "en"
+    },
+    {
+      "id": "UC7ndkZ4vViKiM7kVEgdrlZQ",
+      "name": "Crypto Crew University",
+      "lang": "en"
+    },
+    {
+      "id": "UC-BAHTjeysEpLYmWrZfR_0g",
+      "name": "봄 트레이딩 - BOMB TRADING 비트코인 차트분석",
+      "lang": "ko"
+    },
+    {
+      "id": "UCngIhBkikUe6e7tZTjpKK7Q",
+      "name": "More Crypto Online",
+      "lang": "en"
+    },
+    {
+      "id": "UCwTu6kD2igaLMpxswtcdxlg",
+      "name": "Gareth Soloway",
+      "lang": "en"
+    },
+    {
+      "id": "UCf64J3dPdVRT6OJf57m-uyw",
+      "name": "비트슈아",
+      "lang": "ko"
+    },
+    {
+      "id": "UCia6oYbLKo8fLOguATpACmA",
+      "name": "Blockchain Backer",
+      "lang": "en"
+    },
+    {
+      "id": "UCojKnjrW3D5wT81MMm8l4EA",
+      "name": "The House Of Crypto",
+      "lang": "en"
+    },
+    {
+      "id": "UCgY66N1YS_G9lYMvCQko6yw",
+      "name": "Crypto World",
+      "lang": "en"
+    },
+    {
+      "id": "UCd4Ys__EL_gbJrYq6JscrAw",
+      "name": "Cheeky Crypto",
+      "lang": "en"
+    },
+    {
+      "id": "UCzGUaygjUeV-Zm_DRuFS0pA",
+      "name": "오태민의 지혜의족보",
+      "lang": "ko"
+    },
+    {
+      "id": "UCfQaLLoJYaxg9ZNJVHCR9Lg",
+      "name": "Bitcoin Strategy",
+      "lang": "en"
+    },
+    {
+      "id": "UCf6jaRSw3P2SXyI4njr_Wdg",
+      "name": "비트코인 돈복남TV",
+      "lang": "ko"
+    },
+    {
+      "id": "UCzbpiKRG28T50WlNEzNlSIQ",
+      "name": "크립토 팩트",
+      "lang": "ko"
+    },
+    {
+      "id": "UCdAz9h6B4j48m_Z-5q0GehA",
+      "name": "Crypto Sensei",
+      "lang": "en"
+    },
+    {
+      "id": "UCVEWFrDlFd3qFXCEz8-98Vw",
+      "name": "Tyler Hill Crypto",
+      "lang": "en"
+    },
+    {
+      "id": "UCRuNjeWgdNsWXtlFskRfwmg",
+      "name": "해피카펠라-비트코인 LIVE",
+      "lang": "ko"
+    },
+    {
+      "id": "UCKcaQ9Dvp2cdx7Fo8qMU28g",
+      "name": "코인드림_자산 인사이트",
+      "lang": "ko"
+    },
+    {
+      "id": "UC8QWLZNoN3whQ7QMwoDp78A",
+      "name": "Cilinix Crypto",
+      "lang": "en"
+    },
+    {
+      "id": "UC9stxmmO1eaSTh9F9WETURg",
+      "name": "웨돔의 비트코인",
+      "lang": "ko"
+    },
+    {
+      "id": "UC2iTeBq1P151zPPuENMBq-g",
+      "name": "불장TV, 퍼즈 (ppause)",
+      "lang": "ko"
+    },
+    {
+      "id": "UCnTZT0MkNOi6RUkCRMSXDjQ",
+      "name": "지디티 비트코인-8년차 21년코인졸업생Gdt",
+      "lang": "ko"
+    },
+    {
+      "id": "UCc1v5YPqauju9Ddmxaq2f0A",
+      "name": "차트보는 서울대생",
+      "lang": "ko"
+    },
+    {
+      "id": "UC7Q623FNAshqpyco5fuwh2w",
+      "name": "차트보이TV",
+      "lang": "ko"
+    },
+    {
+      "id": "UCeZ_fkLGty1SX1Dop-uCEEw",
+      "name": "Bitcoin News Alerts",
+      "lang": "en"
+    },
+    {
+      "id": "UCZJ9ZukOgTjKcjN9SJQPf7w",
+      "name": "EZPZ 이지피지 코인주식경제",
+      "lang": "ko"
+    },
+    {
+      "id": "UCmNC1S1jwN8pQJxLB0meTTg",
+      "name": "럭히구봉",
+      "lang": "ko"
+    },
+    {
+      "id": "UCVu8stljjVNfYoISzDUFsbA",
+      "name": "백훈종의 전지적 비트코인 시점",
+      "lang": "ko"
+    },
+    {
+      "id": "UCIwAJlaoj3kKJiBOHCt9FvQ",
+      "name": "코인 인사이트",
+      "lang": "ko"
+    },
+    {
+      "id": "UC-s-nHpmwdybhYdKpH_ZPwA",
+      "name": "버거형 TV [앞서가는 차트분석]",
+      "lang": "ko"
+    },
+    {
+      "id": "UCkUut7ZZ--Lq770kucc0xsg",
+      "name": "코인응급실ㅣ차트분석 No.01채널",
+      "lang": "ko"
+    },
+    {
+      "id": "UCQ5Ijz8r3nCqS_GnVYJwm7w",
+      "name": "C-Zar Gets Crypto ",
+      "lang": "en"
+    },
+    {
+      "id": "UC8Vz2IndbhPtleQmvrlQChg",
+      "name": "The Crypto Report",
+      "lang": "en"
+    },
+    {
+      "id": "UC3vBufn2MqRFyHk297at70w",
+      "name": "비트코인 일루미나티",
+      "lang": "ko"
+    },
+    {
+      "id": "UCcMh5foSNXWg1hl1vr5FUBw",
+      "name": "ALTCOIN CHIEF",
+      "lang": "en"
+    },
+    {
+      "id": "UCbJjgLVFE4F1Dms3h97WUXw",
+      "name": "MegaWhale Crypto",
+      "lang": "en"
+    },
+    {
+      "id": "UC-unM7touB_ltVj3Vo-8p9A",
+      "name": "이힛차트",
+      "lang": "ko"
+    },
+    {
+      "id": "UCKZychZHsAMTFilBlFyrAGA",
+      "name": "2Bit Crypto",
+      "lang": "en"
+    },
+    {
+      "id": "UCNdT65gOiBoPZB9PXLvYqcQ",
+      "name": "코인신사",
+      "lang": "ko"
+    },
+    {
+      "id": "UCKEAONWpYx0iUri_-MI1pPg",
+      "name": "부빗 차트분석 트레이딩-비트코인 미국주식",
+      "lang": "ko"
+    },
+    {
+      "id": "UCd94dV0lgUxOkd8IVXtn2Tg",
+      "name": "팀 그리핀 - 비트코인 & 알트코인 차트 분석",
+      "lang": "ko"
+    },
+    {
+      "id": "UC3MKQzLdxpSIGlfp4QSRqow",
+      "name": "정코난 비트코인 차트연구소",
+      "lang": "ko"
+    },
+    {
+      "id": "UCNBeO8IlXi0X9Jp99m9jd5g",
+      "name": "Heavy Crypto",
+      "lang": "en"
+    },
+    {
+      "id": "UCozTX927BP3r4gOO5Lo2bxA",
+      "name": "차트 진",
+      "lang": "ko"
+    },
+    {
+      "id": "UCD6vWupLJnie8Rr6nWXCAJg",
+      "name": "아인의 비트코인",
+      "lang": "ko"
+    },
+    {
+      "id": "UCWGov9jtKzn6R8lWDj0ULTw",
+      "name": "코인리서처",
+      "lang": "ko"
+    },
+    {
+      "id": "UCENj2A_E-o1fVZdgvyQJvlw",
+      "name": "Koenz Trading",
+      "lang": "en"
+    },
+    {
+      "id": "UCPXRNgDabc1_P2cjZLguzog",
+      "name": "코인쥬코츄코",
+      "lang": "ko"
+    },
+    {
+      "id": "UCd-Rt1oQGAVjOdwPVYsZbjQ",
+      "name": "Road To $1 Million USD",
+      "lang": "en"
+    },
+    {
+      "id": "UCW3eH-pqb-c9_MQNyYP6S6g",
+      "name": "차트분석 정현우",
+      "lang": "ko"
+    },
+    {
+      "id": "UCm8VqlpN2vff3ijhWOyrtdw",
+      "name": "코인챗",
+      "lang": "ko"
+    },
+    {
+      "id": "UC46mQIDcPW54gH9rz3grdjw",
+      "name": "블루웨일 - 비트코인 및 알트코인 분석 채널",
+      "lang": "ko"
+    },
+    {
+      "id": "UCwn8vUp8T8kqSxPJVGBEFtw",
+      "name": "이장우의 비트코인 머니플랜",
+      "lang": "ko"
+    },
+    {
+      "id": "UCz8TmddXpN6E_vuorHCvTkg",
+      "name": "Altcoin Doctor",
+      "lang": "en"
+    },
+    {
+      "id": "UCkxOb5uySw7rr5NgTfK970A",
+      "name": "Zacchy Crypto Update",
+      "lang": "en"
+    },
+    {
+      "id": "UCPeYWJp7kUGkaapm0CGD-ww",
+      "name": "차트선생 정수현",
+      "lang": "ko"
+    },
+    {
+      "id": "UCOpoGdpxWES0Ap_4FmhadCg",
+      "name": "Captain Altcoin",
+      "lang": "en"
+    },
+    {
+      "id": "UCrVd3jiwkT130EiXoDxllZQ",
+      "name": "코인한닢",
+      "lang": "ko"
+    },
+    {
+      "id": "UCxX7Jxkudjf1OPhE0gfRxhQ",
+      "name": "코인하는연구원",
+      "lang": "ko"
+    },
+    {
+      "id": "UCfXGOgvQaRcD20WnpbIfC5Q",
+      "name": "비트코인 멘탈리스트 - 세이클마일러",
+      "lang": "ko"
+    },
+    {
+      "id": "UChjSKtt82IkmL8PsBR8oTTA",
+      "name": "링컨 트레이딩",
+      "lang": "ko"
+    }
+  ],
+  "sections": [
+    {
+      "key": "bitcoin",
+      "label": "비트코인"
+    },
+    {
+      "key": "altcoin",
+      "label": "알트코인"
+    },
+    {
+      "key": "market",
+      "label": "시장 분석"
+    },
+    {
+      "key": "news",
+      "label": "규제·뉴스"
+    },
+    {
+      "key": "learn",
+      "label": "기초·공부"
+    },
+    {
+      "key": "etc",
+      "label": "기타"
+    }
+  ],
+  "outletKind": "AI 영상 요약 매체",
+  "contactUrl": "https://tinalinkeom.vercel.app/",
+  "monetization": {
+    "_help": "group별 후보 목록. url은 기존 실제 제휴 링크만(nadoo-ads/ads.json). days=노출 요일(KST 0=일).",
+    "coupang": [
+      {
+        "id": "cp-wallet",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "🔐",
+        "title": "하드웨어 지갑, 보관 공부부터",
+        "copy": "보관 방법을 알아볼 때 하드웨어 지갑 종류와 가격을 비교해 보세요.",
+        "cta": "쿠팡에서 하드웨어 지갑 보기"
+      },
+      {
+        "id": "cp-monitor",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "🖥️",
+        "title": "차트는 큰 화면으로",
+        "copy": "차트·뉴스를 나란히 보려면 모니터 하나 더.",
+        "cta": "쿠팡에서 모니터 보기"
+      },
+      {
+        "id": "cp-arm",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "🦾",
+        "title": "모니터 암",
+        "copy": "듀얼 모니터 책상을 깔끔하게 정리해요.",
+        "cta": "쿠팡에서 모니터 암 보기"
+      },
+      {
+        "id": "cp-book",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "📘",
+        "title": "블록체인 기초 책",
+        "copy": "시세보다 원리부터, 책으로 차분히 공부해 보세요.",
+        "cta": "쿠팡에서 블록체인 책 보기"
+      },
+      {
+        "id": "cp-econbook",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "📗",
+        "title": "경제·재테크 책",
+        "copy": "투자 판단 전 기본기부터 다지기 좋은 책.",
+        "cta": "쿠팡에서 재테크 책 보기"
+      },
+      {
+        "id": "cp-keyboard",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "⌨️",
+        "title": "키보드",
+        "copy": "오래 쳐도 편한 키보드로 기록하는 습관을.",
+        "cta": "쿠팡에서 키보드 보기"
+      },
+      {
+        "id": "cp-notebook",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "📒",
+        "title": "투자 기록 노트",
+        "copy": "결정 이유를 적어 두면 같은 실수를 덜 해요.",
+        "cta": "쿠팡에서 노트 보기"
+      },
+      {
+        "id": "cp-headset",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "🎧",
+        "title": "헤드셋",
+        "copy": "라이브 방송 듣기엔 편한 헤드셋 하나.",
+        "cta": "쿠팡에서 헤드셋 보기"
+      }
+    ],
+    "cpa": [],
+    "plan": {
+      "비트코인": [
+        "coupang"
+      ],
+      "알트코인": [
+        "coupang"
+      ],
+      "시장 분석": [
+        "coupang"
+      ],
+      "규제·뉴스": [
+        "coupang"
+      ],
+      "기초·공부": [
+        "coupang"
+      ],
+      "기타": [
+        "coupang"
+      ],
+      "home": [
+        "coupang"
+      ]
+    }
+  },
+  "crossLinks": [
+    {
+      "title": "나두 신호등 · 부동산",
+      "desc": "부동산 유튜브 신호등",
+      "url": "https://nadoo-traffic-realestate.vercel.app/"
+    },
+    {
+      "title": "나두 신호등 · AI툴",
+      "desc": "AI 툴 유튜브 신호등",
+      "url": "https://nadoo-traffic-ai.vercel.app/"
+    },
+    {
+      "title": "나두 신호등 · IT리뷰",
+      "desc": "IT·스마트폰 리뷰 유튜브 신호등",
+      "url": "https://nadoo-traffic-it.vercel.app/"
+    },
+    {
+      "title": "나두 신호등 · 자동차",
+      "desc": "자동차 유튜브 신호등",
+      "url": "https://nadoo-traffic-car.vercel.app/"
+    }
+  ],
+  "googleSiteVerification": "LglMaYLzS6dacAPQ5ZgZdPgzdtfLbp_1Rk5vh3WNPlM",
+  "homeColumnAds": [
+    {
+      "id": "cp-wallet",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "하드웨어 지갑, 보관 공부부터",
+      "copy": "보관 방법을 알아볼 때 하드웨어 지갑 종류와 가격을 비교해 보세요.",
+      "cta": "쿠팡에서 하드웨어 지갑 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-monitor",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "차트는 큰 화면으로",
+      "copy": "차트·뉴스를 나란히 보려면 모니터 하나 더.",
+      "cta": "쿠팡에서 모니터 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-arm",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "모니터 암",
+      "copy": "듀얼 모니터 책상을 깔끔하게 정리해요.",
+      "cta": "쿠팡에서 모니터 암 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-book",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "블록체인 기초 책",
+      "copy": "시세보다 원리부터, 책으로 차분히 공부해 보세요.",
+      "cta": "쿠팡에서 블록체인 책 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-econbook",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "경제·재테크 책",
+      "copy": "투자 판단 전 기본기부터 다지기 좋은 책.",
+      "cta": "쿠팡에서 재테크 책 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-keyboard",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "키보드",
+      "copy": "오래 쳐도 편한 키보드로 기록하는 습관을.",
+      "cta": "쿠팡에서 키보드 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-notebook",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "투자 기록 노트",
+      "copy": "결정 이유를 적어 두면 같은 실수를 덜 해요.",
+      "cta": "쿠팡에서 노트 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-headset",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "헤드셋",
+      "copy": "라이브 방송 듣기엔 편한 헤드셋 하나.",
+      "cta": "쿠팡에서 헤드셋 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    }
+  ],
+  "topicName": "코인",
+  "network": [
+    {
+      "id": "car",
+      "label": "자동차",
+      "url": "https://nadoo-traffic-car.vercel.app/"
+    },
+    {
+      "id": "ai",
+      "label": "AI툴",
+      "url": "https://nadoo-traffic-ai.vercel.app/"
+    },
+    {
+      "id": "realestate",
+      "label": "부동산",
+      "url": "https://nadoo-traffic-realestate.vercel.app/"
+    },
+    {
+      "id": "coin",
+      "label": "코인",
+      "url": "https://nadoo-traffic-coin.vercel.app/"
+    },
+    {
+      "id": "it",
+      "label": "IT리뷰",
+      "url": "https://nadoo-traffic-it.vercel.app/"
+    }
+  ],
+  "headlineRule": "코인·이슈 이름 포함, 가격 예측을 단정하는 제목 금지",
+  "slugExample": "bitcoin-etf-flows-weekly-recap",
+  "verdictGreen": "온체인·거래량 같은 데이터, 규제 원문, 프로젝트 구조 설명처럼 근거가 분명한 정보",
+  "verdictRed": "과장된 제목, 근거 부족한 가격 예측, 특정 코인·거래소 홍보 위주, 알맹이 없음",
+  "aboutGreen": "데이터·규제 원문·프로젝트 구조 설명처럼 근거가 분명한 정보가 있어요.",
+  "briefFlow": "비트코인·알트코인·규제 등 흐름",
+  "fallbackSlug": "crypto-news",
+  "adModelFallback": "",
+  "guessRules": [
+    [
+      "규제|sec|법|정책|regulat|etf|뉴스|news",
+      "규제·뉴스"
+    ],
+    [
+      "비트코인|bitcoin|btc",
+      "비트코인"
+    ],
+    [
+      "이더|eth|솔라나|sol|xrp|리플|알트|altcoin|doge",
+      "알트코인"
+    ],
+    [
+      "차트|분석|전망|analysis|market|시장",
+      "시장 분석"
+    ],
+    [
+      "기초|입문|원리|explained|공부",
+      "기초·공부"
+    ]
+  ],
+  "promptExtra": [
+    "red일 때 reason은 '과장된 제목', '근거 부족', '홍보 위주'처럼 담백하게만 써. 사기·조작 같은 단정적 비난 표현은 쓰지 마.",
+    "가격 전망과 매수·매도 의견은 '~라고 주장했다', '~라고 전망했다'처럼 영상 화자의 의견으로 써. 기사 스스로 투자를 권하는 문장은 절대 쓰지 마."
+  ],
+  "aboutRed": "과장된 제목, 근거가 부족한 가격 예측, 특정 코인·거래소 홍보 위주의 영상이에요.",
+  "aboutExtra": "투자 권유 아님: 이 사이트의 기사와 신호등 판정은 영상 내용을 정리한 참고 정보이며 매수·매도 추천이 아닙니다.",
+  "homeNotice": "<b>투자 권유 아님</b> · AI가 영상을 요약한 참고 정보이며 매수·매도 추천이 아닙니다. 가상자산은 가격 변동이 크고 원금 손실 위험이 있어요."
+}
